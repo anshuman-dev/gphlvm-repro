@@ -1,0 +1,12 @@
+============================================================
+Results: Hyperbolic GPLVM vs Euclidean GPLVM
+============================================================
+Metric                              Hyperbolic  Euclidean
+------------------------------------------------------------
+Mean stress (lower=better)              0.1058     0.1321
+Taxonomic coherence (lower=better)      2.7383     3.2255
+Final GP log-likelihood (higher=better)   -1942.52   -1948.78
+------------------------------------------------------------
+Stress winner                            Hyp ✓
+GP fit winner                            Hyp ✓
+============================================================
